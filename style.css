@@ -1,0 +1,52 @@
+h1{
+    font-size: 3rem;
+    text-align: center;
+}
+
+#openCardsBtn {
+  background: #4f46e5;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#openCardsBtn:hover {
+  background: #3730a3;
+}
+
+#loader {
+  text-align: center;
+  font-size: 1.6rem;
+  padding: 1.3rem;
+  font-weight: bold;
+}
+
+#cards{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.4rem;
+  padding: 1.5rem;
+  background-color: #f5f6fa;
+}
+
+.card{
+    width: 270px;
+    height: 220px;
+    text-align: center;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 1.4rem;
+}
+
+.card h2 {
+  font-size: 1.8rem;
+  margin-bottom: 2rem;
+}
+
+.card p {
+  font-size: 1.3rem;
+  color: #555;
+}

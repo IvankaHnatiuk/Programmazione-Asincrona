@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Bicicletta Mountain Bike",
+    "category": "Sport",
+    "price": 450
+  },
+  {
+    "id": 2,
+    "name": "Smartphone Galaxy",
+    "category": "Elettronica",
+    "price": 699
+  },
+  {
+    "id": 3,
+    "name": "T-shirt Basic",
+    "category": "Abbigliamento",
+    "price": 19.99
+  },
+  {
+    "id": 4,
+    "name": "Laptop Pro 15",
+    "category": "Informatica",
+    "price": 1299
+  },
+  {
+    "id": 5,
+    "name": "Scarpe Running",
+    "category": "Sport",
+    "price": 89.90
+  },
+  {
+    "id": 6,
+    "name": "Cuffie Bluetooth",
+    "category": "Elettronica",
+    "price": 59.99
+  },
+  {
+    "id": 7,
+    "name": "Tavolo da Pranzo",
+    "category": "Arredamento",
+    "price": 249
+  },
+  {
+    "id": 8,
+    "name": "Macchina del Caffè",
+    "category": "Casa",
+    "price": 129.90
+  },
+  {
+    "id": 9,
+    "name": "Zaino da Viaggio",
+    "category": "Accessori",
+    "price": 49.90
+  },
+  {
+    "id": 10,
+    "name": "Libro JavaScript per Principianti",
+    "category": "Libri",
+    "price": 24.99
+  }
+]
